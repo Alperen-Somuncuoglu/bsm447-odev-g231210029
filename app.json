@@ -22,6 +22,12 @@
     "plugins": [
       "expo-font",
       "expo-status-bar"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8bf8cc68-30f5-4757-a881-a30ba39c17b6"
+      }
+    },
+    "owner": "alperensomuncuoglu"
   }
 }
