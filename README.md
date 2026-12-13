@@ -25,7 +25,7 @@
 ## Bağlantılar
 
 - **APK:** https://expo.dev/accounts/alperensomuncuoglu/projects/bsm447-odev-g231210029/builds/2091204d-fc18-45b8-820d-a052c37044c6
-- **Ekran kaydı (≤ 1 dk):** BURAYA_VIDEO_BAĞLANTISI
+- **Ekran kaydı (≤ 1 dk):** https://drive.google.com/file/d/1pok6W_c-y6knetp2DvsJG11maWawcRH2/view?usp=sharing
 
 ## Çalıştırma
 
