@@ -16,6 +16,16 @@
 
 **Ek kural 8:** Arama kutusunda Enter'a basınca arama kaydedilir; son 5 arama kutunun altında çip olarak görünür, dokununca o arama yapılır. Son aramalar da AsyncStorage'da saklanır.
 
+## Proje yapısı
+
+- `App.js` — Giriş noktası; Stack Navigator içinde alt sekmeler (Liste, Kaydedilenler) ve sekmelerin üstünde açılan Detay ekranı.
+- `src/screens/ListScreen.js` — API'den sayfa sayfa karakter çeken, arama ve son 5 arama çiplerini içeren liste ekranı.
+- `src/screens/DetailScreen.js` — Seçilen karakterin bilgileri ve Kaydet / Kaydedilenlerden çıkar düğmesi.
+- `src/screens/SavedScreen.js` — Kaydedilen karakterlerin listesi.
+- `src/components/CharacterRow.js` — Listede ve Kaydedilenler'de kullanılan satır: görsel, ad ve durum rozeti.
+- `src/components/StatusBadge.js` — Duruma göre renklenen rozet (Alive yeşil, Dead kırmızı, unknown gri).
+- `src/context/SavedContext.js` — Kaydedilen karakterleri tutan ve AsyncStorage'a yazan Context.
+
 ## Ekran görüntüleri
 
 | Liste | Detay | Kaydedilenler |
